@@ -14,6 +14,29 @@ The Symbolic Tensor Graph is a generator for [Chakra Execution Trace (ET)](https
 - Generate synthetic transformer workloads in Chakra ET format.
 - Supports multiple parallelism strategies (DP, TP, PP, SP).
 - Support customized model dimensions for Transformer Models (batch, seq, dmodel, dff, n_head)
+- **NEW:** Computation graph visualization tools
+- **NEW:** Comprehensive documentation organized by date
+
+## 📚 Documentation
+
+All documentation has been organized by date in the `docs/` directory. See [docs/README.md](docs/README.md) for the complete index.
+
+### Quick Links
+- **Getting Started**: [Project Architecture](docs/2025-12-27/项目架构分析.md)
+- **CSV Guide**: [CSV & Computation Graph Complete Guide](docs/2025-12-24/CSV文件与计算图生成完全指南.md)
+- **Visualization**: [Quick Start](docs/2025-12-28/可视化快速开始.md)
+- **Parallel Strategies**: [Implementation Details](docs/2025-12-22/并行逻辑实现详解.md)
+- **Decode Stage**: [Modern GQA](docs/2025-12-26/MODERN_DECODE_GQA.md)
+
+### Documentation by Date
+- **2025-12-21**: Project setup, ET file viewing (2 docs)
+- **2025-12-22**: Parallel strategy analysis (4 docs)
+- **2025-12-24**: CSV generation guide (1 doc)
+- **2025-12-26**: Decode stage simulation (2 docs)
+- **2025-12-27**: Architecture & KV analysis (2 docs)
+- **2025-12-28**: Visualization & field reference (6 docs)
+
+Total: 17 markdown documents + 1 index
 
 ## Installation
 
